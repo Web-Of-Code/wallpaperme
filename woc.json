@@ -1,0 +1,10 @@
+{
+  "name": "WallPaperME",
+  "tagline": "Live, interactive wallpapers behind your desktop icons. Native, light.",
+  "platform": "Windows",
+  "stack": "Rust",
+  "licence": "MIT",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}

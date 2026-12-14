@@ -1,0 +1,23 @@
+/target
+/assets/*-preview.png
+/dist
+
+# build output and keys
+node_modules/
+dist/
+release/
+target/
+build/
+out/
+publish/
+staging/
+third_party/
+bin/
+obj/
+.gradle/
+keys/
+*.keystore
+local.properties
+__pycache__/
+.venv/
+TestResults/
